@@ -1,6 +1,8 @@
 # 🖥️ System Snapshot Tool
 
-A simple Bash script that creates a compressed backup of any directory and logs the operation.
+<img width="765" height="595" alt="bash-snapshot" src="https://github.com/user-attachments/assets/5b912827-6a34-4a14-99c9-b8b0c697a0aa" />
+
+This project is a Bash-based system snapshot tool that automates directory backups and records backup activity. It was built to practice Linux administration and Bash scripting as part of my DevOps learning journey. 
 
 ## Features
 
@@ -14,9 +16,11 @@ A simple Bash script that creates a compressed backup of any directory and logs 
 ## Technologies
 
 - Bash
-- Linux
+- Linux(Ubuntu/WSL)
 - tar
 - awk
+- Git
+- GitHub
 
 ## Project Structure
 
@@ -68,7 +72,8 @@ Snapshot successful!
 
 - Bash scripting
 - Linux commands
-- File compression
+- File compression with tar
+- Directory validation
 - Conditional logic
 - Functions
 - Loops
