@@ -79,3 +79,11 @@ Snapshot successful!
 - Loops
 - Logging
 - User input
+
+## Future Improvements
+
+- Accept directory as a command-line argument
+- Automatically create backup and log directories if missing
+- Delete backups older than a specified number of days
+- Add colored terminal output
+- Support excluding specific files or folders
